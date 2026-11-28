@@ -13,7 +13,8 @@ kunde = query_params.get("kunde", "").lower().strip()
 # (Kannst du beliebig erweitern)
 kunden_passwoerter = {
     "anna": "geheim123",
-    "mueller": "familie2026"
+    "mueller": "familie2026",
+    "jasin": "jasin123"
 }
 
 # Prüfen, ob der Kunde in der URL existiert
